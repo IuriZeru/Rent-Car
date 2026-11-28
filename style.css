@@ -43,7 +43,7 @@ nav a:hover{
     margin: 20px 50px;
     color: #ffffff;
     height: auto;
-  min-height: 400px;
+  min-height: 480px;
   overflow: visible;
      
 }
@@ -129,6 +129,9 @@ nav a:hover{
     margin-top: 10px;
 }
 .popular-cars {
+    position: relative;
+    left: 500px;
+    width:60%;
     padding: 40px 50px;
 }
 
@@ -164,7 +167,6 @@ nav a:hover{
     width: calc(33.333% - 14px);
     display: flex;
     flex-direction: column;
-     
 }
 
 
@@ -175,6 +177,9 @@ nav a:hover{
     margin-top: auto;
 }
 .why-us {
+  width: 60%;
+  position: relative;
+  left: 500px;
     padding: 40px 50px;
     background-color: #fcfcfc;
 }
@@ -374,42 +379,7 @@ nav a:hover{
 .footer .store { display: block; height: 32px; margin-bottom: 15px; }
 
 .footer .copy { clear: both; text-align: center; font-size: 10px; color: #888; padding-top: 40px; }
-.vehicle-hero {
-    text-align: center;
-    margin: 50px auto;
-    max-width: 1200px;
-    padding: 0 20px;
-}
-.vehicle-herotext{
-    padding: 72px 60px;
-    font-size: 22px;
-    font-weight: bold;
-     margin-bottom: 30px;
-}
-.groups-container {
-    display: flex;
-    justify-content: center;
-   gap: 20px;
-    flex-wrap: wrap;
-    
-}
-.vehicle-category {
-    display: flex;
-    justify-content: space-around;
-    padding: 40px 50px;
-    list-style: none;
-}
-group-btn{
-    background-color: #f8f9fa;
-    border: none;
-    padding: 14px 28px;
-    border-radius: 30px;
-    font-size: 16px;
-    font-weight: 500;
-    color: #333333;
-    cursor: pointer;
-    transition: all 0.3s ease}
-    
+
     .right .app-screen {
   position: absolute;
   left: 170px;
@@ -417,5 +387,4 @@ group-btn{
   width: 210px;
   height: 470px;
   border-radius: 20px;
-  
 }
