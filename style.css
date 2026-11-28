@@ -129,10 +129,9 @@ nav a:hover{
     margin-top: 10px;
 }
 .popular-cars {
-    position: relative;
-    left: 500px;
-    width:60%;
-    padding: 40px 50px;
+  box-sizing: border-box;
+    width: 1000px;
+    padding: 40px 0px;
 }
 
 .popular-cars h2 {
@@ -151,7 +150,7 @@ nav a:hover{
     border: 1px solid #e0e0e0;
     padding: 20px;
     border-radius: 12px;
-    width: calc(33.333% - 14px);
+    width: 500px;
 }
 
 .car-card h3 {
@@ -177,10 +176,9 @@ nav a:hover{
     margin-top: auto;
 }
 .why-us {
-  width: 60%;
-  position: relative;
-  left: 500px;
-    padding: 40px 50px;
+   width: 1000px;
+  box-sizing: border-box;
+    padding: 40px 0px;
     background-color: #fcfcfc;
 }
 
@@ -188,6 +186,12 @@ nav a:hover{
     font-size: 28px;
     margin-bottom: 25px;
     color: #222222;
+}
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .features-grid {
@@ -223,7 +227,7 @@ nav a:hover{
     margin-bottom: 15px;
 }
 .facts {
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
   padding: 56px 48px;
   border-radius: 20px;
@@ -246,9 +250,11 @@ nav a:hover{
 .stat span { font-size: 13px; color: #5e5b6b; }
 .stat img { width: 40px; height: 40px; display: block; margin: 0 auto 8px; }
 .download {
-  width: 1000px;
+  width: 1100px;
   margin: 0 auto;
   overflow: hidden;
+  position: relative;
+  left: 100px;
 }
 
 .left {
@@ -283,7 +289,8 @@ nav a:hover{
   float: right;
   width: 400px;
   position: relative;
-  left: -100px;
+  left: -200px;
+  top: 30px;
 }
 
 .right img {
@@ -374,13 +381,12 @@ nav a:hover{
 .footer ul { list-style: none; padding: 0; }
 .footer li { margin-bottom: 8px; font-size: 11px; }
 .footer li a { color: #000; text-decoration: none; }
-
 .footer .social img { width: 16px; margin-right: 10px; }
 .footer .store { display: block; height: 32px; margin-bottom: 15px; }
 
 .footer .copy { clear: both; text-align: center; font-size: 10px; color: #888; padding-top: 40px; }
 
-    .right .app-screen {
+.right .app-screen {
   position: absolute;
   left: 170px;
   top: 15px;
