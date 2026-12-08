@@ -565,3 +565,17 @@ img { max-width: 100%; }
   .footer .info img { position: static; margin: 0 auto 5px; display: block; }
   .footer .store { margin: 0 auto 15px; }
 }
+
+#menu-toggle,
+.burger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  header { flex-direction: row; flex-wrap: wrap; }
+  .burger { display: block; font-size: 30px; cursor: pointer; }
+  nav { display: none; order: 3; width: 100%; }
+  #menu-toggle:checked ~ nav { display: block; }
+  nav ul { flex-direction: column; align-items: center; }
+  .contact-header { order: 4; width: 100%; }
+}
