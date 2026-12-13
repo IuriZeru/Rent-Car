@@ -97,212 +97,12 @@
     font-weight: 700;
   }
 
-  .vehicles-page .footer { padding-top: 40px; padding-bottom: 30px; }
-  .vehicles-page .footer .top,
-  .vehicles-page .footer .bottom {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 30px;
-  }
-  .footer,
-.vehicles-page .footer {
-  width: 100%;
-  max-width: 1340px;
-  margin: 0 auto;
-  padding: 40px 70px 30px;
-}
-
-.footer .top,
-.vehicles-page .footer .top {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  margin-bottom: 40px;
-}
-
-.footer .bottom,
-.vehicles-page .footer .bottom {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1fr;
-  align-items: start;
-  gap: 30px;
-}
-
-.footer .col,
-.vehicles-page .footer .col {
-  float: none;
-  width: auto;
-}
-
-.footer .info,
-.vehicles-page .footer .info {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 0;
-  position: static;
-  font-size: 14px;
-}
-
-.footer .info .circle,
-.vehicles-page .footer .info .circle {
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: #5937e0;
-}
-
-.footer .info .circle.orange,
-.vehicles-page .footer .info .circle.orange {
-  background: #ff9f0a;
-}
-
-.footer .info .circle img,
-.vehicles-page .footer .info .circle img {
-  position: static;
-  display: block;
-  margin: 0;
-  width: 20px;
-  height: auto;
-}
-
-.footer .info p {
-  margin: 0 0 2px;
-  color: #666666;
-  font-size: 12px;
-}
-
-.footer .info b,
-.vehicles-page .footer .info b {
-  display: block;
-  color: #000000;
-  font-size: 14px;
-}
-
-.footer .slogan,
-.vehicles-page .footer .slogan {
-  max-width: 270px;
-  color: #222222;
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 24px;
-}
-
-.footer h4,
-.vehicles-page .footer h4 {
-  margin-bottom: 16px;
-  color: #000000;
-  font-size: 17px;
-}
-
-.footer ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.footer li,
-.vehicles-page .footer li {
-  margin-bottom: 10px;
-  font-size: 14px;
-}
-
-.footer li a {
-  color: #333333;
-  text-decoration: none;
-}
-
-.footer li a:hover {
-  color: #5937e0;
-}
-
-.footer .social {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 18px;
-}
-
-.footer .social img,
-.vehicles-page .footer .social img {
-  display: block;
-  width: 22px;
-  height: auto;
-  margin-right: 0;
-}
-
-.footer .store,
-.vehicles-page .footer .store {
-  display: block;
-  width: 155px;
-  height: auto;
-  margin-bottom: 12px;
-}
-
-.footer .copy,
-.vehicles-page .footer .copy {
-  clear: both;
-  padding-top: 50px;
-  color: #888888;
-  font-size: 13px;
-  text-align: center;
-}
-
 html,
 body {
   max-width: 100%;
   overflow-x: hidden;
   overflow-y: auto;
   height: auto;
-}
-
-@media (max-width: 1100px) {
-  html,
-  body {
-    overflow-x: hidden;
-  }
-
-  section.hero {
-    width: auto;
-    margin: 20px;
-  }
-
-  .popular-cars,
-  .why-us {
-    width: 100%;
-    padding: 40px 20px;
-  }
-
-  .facts {
-    margin: 0 20px;
-  }
-
-  .download {
-    width: 100%;
-    left: 0;
-    padding: 0 20px;
-  }
-
-  .right {
-    left: 0;
-  }
-
-  div.hero {
-    width: auto;
-    margin: 40px 20px;
-  }
-
-  .footer {
-    width: 100%;
-    padding: 40px 20px;
-  }
 }
 
 #menu-toggle {
@@ -336,54 +136,17 @@ body {
   }
 }
 
-@media (max-width: 1100px) {
-  html, body { overflow-x: hidden; }
+@media (max-width: 1000px) {
+  .vehicles-page .container { padding: 0 20px; }
+  .vehicles-page header { padding: 20px; }
+  .vehicles-page nav ul { gap: 20px; }
+  .vehicles-grid { grid-template-columns: repeat(2, 1fr); }
+}
 
-  section.hero {
-    width: auto;
-    margin: 20px;
-  }
-
-  .popular-cars,
-  .why-us {
-    width: 100%;
-    padding: 40px 20px;
-  }
-
-  .facts { margin: 0 20px; }
-
-  .download {
-    width: 100%;
-    left: 0;
-    padding: 0 20px;
-  }
-  .right { left: 0; }
-
-  div.hero {
-    width: auto;
-    margin: 40px 20px;
-  }
-
-  .footer {
-    width: 100%;
-    padding: 40px 20px;
-  }
-
-  @media (max-width: 1000px) {
-    .vehicles-page .container { padding: 0 20px; }
-    .vehicles-page header { padding: 20px; }
-    .vehicles-page nav ul { gap: 20px; }
-    .vehicles-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-
-  @media (max-width: 768px) {
-    .page-title { font-size: 30px; }
-    .vehicles-grid { grid-template-columns: 1fr; }
-    .vehicle-img { height: 180px; }
-    .brands { justify-content: center; margin: 60px 0 40px; padding: 30px 20px; font-size: 20px; }
-    .vehicles-page .contact-header { order: 4; justify-content: center; }
-  }
-
-  .vehicles-page .footer .info .circle img { position: static; display: block; margin: 0; width: 20px; }
-  .vehicles-page .footer .info b { font-size: 14px; }
-  .vehicles-page .footer .info .circle { display: flex; }
+@media (max-width: 768px) {
+  .page-title { font-size: 30px; }
+  .vehicles-grid { grid-template-columns: 1fr; }
+  .vehicle-img { height: 180px; }
+  .brands { justify-content: center; margin: 60px 0 40px; padding: 30px 20px; font-size: 20px; }
+  .vehicles-page .contact-header { order: 4; justify-content: center; }
+}
