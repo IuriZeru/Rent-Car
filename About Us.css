@@ -157,16 +157,8 @@
   color: #fff;
 }
 
-.app-phone {
-  display: flex;
-  justify-content: center;
-}
-
-.app-phone img {
-  width: 220px;
-  border-radius: 26px;
-  border: 6px solid #111;
-  background: #fff;
+.about-app-banner .right {
+  margin: 0 auto;
 }
 
 .app-tag {
