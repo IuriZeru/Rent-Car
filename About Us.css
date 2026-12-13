@@ -318,3 +318,37 @@
   border-radius: 18px;
   display: block;
 }
+
+@media (max-width: 1000px) {
+  .about-page .container,
+  .about-page header { padding-left: 20px; padding-right: 20px; }
+  .about-page nav ul { gap: 20px; }
+  .about-intro,
+  .about-memories,
+  .about-app-banner,
+  .about-cta { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .about-page header { padding: 20px; }
+  .about-page .burger { display: block; font-size: 30px; cursor: pointer; }
+  .about-page nav { display: none; width: 100%; }
+  .about-page #menu-toggle:checked ~ nav { display: block; }
+  .about-page nav ul { flex-direction: column; align-items: center; gap: 15px; }
+
+  .about-page-title { font-size: 32px; margin: 28px 0 36px; }
+  .about-intro h2,
+  .memories-text h2,
+  .app-content h2,
+  .about-reviews h2,
+  .cta-content h2 { font-size: 28px; }
+  .about-features-grid,
+  .about-stats,
+  .memories-list,
+  .reviews-grid { grid-template-columns: 1fr; }
+  .about-app-banner,
+  .about-cta { padding: 32px 22px; text-align: center; }
+  .app-stores { justify-content: center; }
+  .cta-phone { font-size: 24px; }
+}
