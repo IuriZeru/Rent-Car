@@ -68,37 +68,9 @@
   align-items: center;
   justify-content: center;
   height: 340px;
-  margin-bottom: 18px;
 }
 
 .main-photo-box img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.thumb-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-
-.thumb-btn {
-  border: 2px solid transparent;
-  border-radius: 14px;
-  background: #fafafa;
-  padding: 10px;
-  height: 92px;
-  cursor: pointer;
-  transition: border-color 0.2s ease;
-}
-
-.thumb-btn.active,
-.thumb-btn:hover {
-  border-color: #5937e0;
-}
-
-.thumb-btn img {
   width: 100%;
   height: 100%;
   object-fit: contain;

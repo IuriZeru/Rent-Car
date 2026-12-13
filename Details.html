@@ -44,12 +44,6 @@
                 <div class="main-photo-box">
                     <img id="car-main-img" src="img/mercedes-sedan.jpg" alt="Mercedes Sedan">
                 </div>
-
-                <div class="thumb-row" id="thumb-row">
-                    <button type="button" class="thumb-btn active" data-src="img/mercedes-sedan.jpg"><img src="img/mercedes-sedan.jpg" alt="View 1"></button>
-                    <button type="button" class="thumb-btn" data-src="img/mercedes-sedan-2.jpg"><img src="img/mercedes-sedan-2.jpg" alt="View 2"></button>
-                    <button type="button" class="thumb-btn" data-src="img/maybach-sedan.jpg"><img src="img/maybach-sedan.jpg" alt="View 3"></button>
-                </div>
             </div>
 
             <div class="details-specs-col">
@@ -278,20 +272,6 @@
         document.getElementById('spec-doors').textContent = selected.doors;
         document.getElementById('spec-seats').textContent = selected.seats;
         document.getElementById('spec-distance').textContent = selected.distance;
-
-        const firstThumb = document.querySelector('.thumb-btn');
-        if (firstThumb) {
-            firstThumb.dataset.src = selected.img;
-            firstThumb.querySelector('img').src = selected.img;
-        }
-
-        document.querySelectorAll('.thumb-btn').forEach((btn) => {
-            btn.addEventListener('click', () => {
-                document.querySelector('.thumb-btn.active')?.classList.remove('active');
-                btn.classList.add('active');
-                document.getElementById('car-main-img').src = btn.dataset.src;
-            });
-        });
 
         document.getElementById('btn-rent').addEventListener('click', () => {
             document.getElementById('rent-notice').hidden = false;
