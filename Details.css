@@ -1,0 +1,254 @@
+.details-page * { font-family: "Work Sans", Arial, sans-serif; }
+
+.details-page .container {
+  width: 100%;
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 70px;
+}
+
+.details-page header {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 25px 70px;
+}
+
+.details-page nav ul { gap: 45px; }
+.details-page nav a { font-weight: 500; }
+.details-page nav a.current { font-weight: 700; color: #000; }
+
+.details-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 50px;
+  margin: 35px 0 90px;
+  align-items: start;
+}
+
+.details-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.details-title-row h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #000;
+  line-height: 1.1;
+}
+
+.details-title-row .car-type {
+  color: #666;
+  font-size: 16px;
+  margin-top: 6px;
+}
+
+.details-price {
+  text-align: right;
+}
+
+.details-price strong {
+  color: #5937e0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.details-price span {
+  color: #666;
+  font-size: 15px;
+}
+
+.main-photo-box {
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 340px;
+  margin-bottom: 18px;
+}
+
+.main-photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumb-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.thumb-btn {
+  border: 2px solid transparent;
+  border-radius: 14px;
+  background: #fafafa;
+  padding: 10px;
+  height: 92px;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.thumb-btn.active,
+.thumb-btn:hover {
+  border-color: #5937e0;
+}
+
+.thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.details-specs-col h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.spec-box {
+  background: #fafafa;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.spec-box img {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 4px;
+}
+
+.spec-box strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+}
+
+.spec-box span {
+  font-size: 14px;
+  color: #666;
+}
+
+.btn-rent {
+  width: 100%;
+  max-width: 290px;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #5937e0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.btn-rent:hover { background: #4527c4; }
+
+.rent-notice {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.equipment-block {
+  margin-top: 28px;
+}
+
+.equipment-block h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.equipment-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.equipment-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #444;
+  font-size: 15px;
+}
+
+.equipment-list li span {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #5937e0;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.other-cars {
+  margin: 40px 0 90px;
+}
+
+.other-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.other-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.view-all {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.view-all:hover { color: #5937e0; }
+
+@media (max-width: 1000px) {
+  .details-page .container,
+  .details-page header { padding-left: 20px; padding-right: 20px; }
+  .details-page nav ul { gap: 20px; }
+  .details-hero { grid-template-columns: 1fr; gap: 36px; }
+}
+
+@media (max-width: 768px) {
+  .details-page header { padding: 20px; }
+  .details-page .burger { display: block; font-size: 30px; cursor: pointer; }
+  .details-page nav { display: none; width: 100%; }
+  .details-page #menu-toggle:checked ~ nav { display: block; }
+  .details-page nav ul { flex-direction: column; align-items: center; gap: 15px; }
+
+  .details-title-row h1 { font-size: 30px; }
+  .details-price strong { font-size: 28px; }
+  .main-photo-box { height: 240px; }
+  .specs-grid { grid-template-columns: repeat(2, 1fr); }
+  .btn-rent { max-width: 100%; }
+  .other-header h2 { font-size: 26px; }
+}
