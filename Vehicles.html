@@ -3,38 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rent Car</title>
+    <title>Rent Car - Vehicles</title>
+        <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Vehicles.css">
 </head>
-<body>
+<body class="vehicles-page">
     <header>
-        <h1>Car Rental</h1>
+        <a class="brand" href="index.html"><img src="img/logo.jpg" alt="">Car Rental</a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="burger">☰</label>
+
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="vehicles.html">Vehicles</a></li>
-                <li><a href="details.html">Details</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="Vehicles.html" class="current">Vehicles</a></li>
+                <li><a href="Details.html">Details</a></li>
+                <li><a href="About%20Us.html">About Us</a></li>
+                <li><a href="Contact%20Us.html">Contact Us</a></li>
             </ul>
         </nav>
-        <div class="contact-header">    
-        <p>Need help?</p>
-        <p>+996 247-1680</p>
-        </div>
     </header>
-    <section class="vehicle-hero">
-        <section class="vehicle-herotext">
-            <h2>Select a vehicle group</h2>
-        </section>
+
+    <main class="container">
+        <h2 class="page-title">Select a vehicle group</h2>
+
         <div class="groups-container">
-        <button class="group-btn active">All vehicles</button>
-        <button class="group-btn">Sedan</button>
-        <button class="group-btn">Cabriolet</button>
-        <button class="group-btn">Pickup</button>
-        <button class="group-btn">Suv</button>
-        <button class="group-btn">Minivan</button>
-    </div>
-    </body>
+            <button class="group-btn active">All vehicles</button>
+            <button class="group-btn"><img src="img/cars/sedan.svg" alt="">Sedan</button>
+            <button class="group-btn"><img src="img/cars/cabriolet.svg" alt="">Cabriolet</button>
+            <button class="group-btn"><img src="img/cars/pickup.svg" alt="">Pickup</button>
+            <button class="group-btn"><img src="img/cars/suv.svg" alt="">Suv</button>
+            <button class="group-btn"><img src="img/cars/van.svg" alt="">Minivan</button>
+        </div>
+
+        <section class="brands">
+            <span>Toyota</span>
+            <span>Ford</span>
+            <span>Mercedes</span>
+            <span>Jeep</span>
+            <span>BMW</span>
+            <span>Audi</span>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="top">
+            <a class="brand" href="index.html"><img src="img/logo.jpg" alt="">Car Rental</a>
+            <div class="info">
+                <div><p>📍Address</p><b>Oxford Ave. Cary, NC 27511</b></div>
+            </div>
+            <div class="info">
+                <div><p>📧Email</p><b>nwiger@yahoo.com</b></div>
+            </div>
+            <div class="info">
+                <div><p>📞Phone</p><b>+537 547-6401</b></div>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <div class="col">
+                <h4 class="slogan">Faucibus faucibus pellentesque dictum turpis. Id pellentesque turpis massa a id iaculis lorem t...</h4>
+                <div class="social">
+                    <a href="#"><img src="img/face.jpg" alt="facebook"></a>
+                    <a href="#"><img src="img/inst.jpg" alt="instagram"></a>
+                    <a href="#"><img src="img/x.jpg" alt="x"></a>
+                </div>
+            </div>
+            <div class="col">
+                <h4>Useful links</h4>
+                <ul>
+                    <li><a href="About%20Us.html">About us</a></li>
+                    <li><a href="Contact%20Us.html">Contact us</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>Vehicles</h4>
+                <ul>
+                    <li><a href="#">Sedan</a></li>
+                    <li><a href="#">Cabriolet</a></li>
+                    <li><a href="#">Pickup</a></li>
+                    <li><a href="#">Minivan</a></li>
+                    <li><a href="#">SUV</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>Download App</h4>
+                <a href="#"><img class="store" src="img/App%20Store.jpg" alt="App Store"></a>
+                <a href="#"><img class="store" src="img/play%20market.jpg" alt="Google Play"></a>
+            </div>
+        </div>
+        <p class="copy">© Copyright Car Rental 2024. Design by Figma.guru</p>
+    </footer>
+</body>
 </html>
-         
