@@ -48,6 +48,14 @@
   .group-btn img { width: 30px; filter: brightness(0); }
   .group-btn:hover { background: #ece8fb; }
   .group-btn.active { background: #5937e0; color: #fff; }
+  .group-btn.active img { filter: brightness(0) invert(1); }
+
+  .no-vehicles {
+    margin: 40px 0;
+    text-align: center;
+    color: #666;
+    font-size: 18px;
+  }
 
   .vehicles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .vehicle-card { padding: 24px; border-radius: 16px; background: #fafafa; }

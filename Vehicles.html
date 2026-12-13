@@ -30,16 +30,16 @@
         <h2 class="page-title">Select a vehicle group</h2>
 
         <div class="groups-container">
-            <button class="group-btn active">All vehicles</button>
-            <button class="group-btn"><img src="img/cars/sedan.svg" alt="">Sedan</button>
-            <button class="group-btn"><img src="img/cars/cabriolet.svg" alt="">Cabriolet</button>
-            <button class="group-btn"><img src="img/cars/pickup.svg" alt="">Pickup</button>
-            <button class="group-btn"><img src="img/cars/suv.svg" alt="">Suv</button>
-            <button class="group-btn"><img src="img/cars/van.svg" alt="">Minivan</button>
+            <button class="group-btn active" data-group="all">All vehicles</button>
+            <button class="group-btn" data-group="sedan"><img src="img/cars/sedan.svg" alt="">Sedan</button>
+            <button class="group-btn" data-group="cabriolet"><img src="img/cars/cabriolet.svg" alt="">Cabriolet</button>
+            <button class="group-btn" data-group="pickup"><img src="img/cars/pickup.svg" alt="">Pickup</button>
+            <button class="group-btn" data-group="suv"><img src="img/cars/suv.svg" alt="">Suv</button>
+            <button class="group-btn" data-group="minivan"><img src="img/cars/van.svg" alt="">Minivan</button>
         </div>
 
         <section class="vehicles-grid">
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sedan">
                 <img class="vehicle-img" src="img/mercedes-sedan.jpg" alt="Mercedes Sedan">
                 <div class="vehicle-info">
                     <div>
@@ -58,7 +58,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sport">
                 <img class="vehicle-img" src="img/mercedes-sport.jpg" alt="Mercedes Sport">
                 <div class="vehicle-info">
                     <div>
@@ -77,7 +77,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sedan">
                 <img class="vehicle-img" src="img/mercedes-sedan-2.jpg" alt="Mercedes Sedan">
                 <div class="vehicle-info">
                     <div>
@@ -96,7 +96,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="suv">
                 <img class="vehicle-img" src="img/porsche-cayenne.jpg" alt="Porsche SUV">
                 <div class="vehicle-info">
                     <div>
@@ -115,7 +115,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sedan">
                 <img class="vehicle-img" src="img/toyota-sedan.jpg" alt="Toyota Sedan">
                 <div class="vehicle-info">
                     <div>
@@ -134,7 +134,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="suv">
                 <img class="vehicle-img" src="img/porsche-macan.jpg" alt="Porsche SUV">
                 <div class="vehicle-info">
                     <div>
@@ -153,7 +153,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="minivan">
                 <img class="vehicle-img" src="img/mercedes-van.jpg" alt="Mercedes Van">
                 <div class="vehicle-info">
                     <div>
@@ -172,7 +172,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sport">
                 <img class="vehicle-img" src="img/toyota-sport.jpg" alt="Toyota Sport">
                 <div class="vehicle-info">
                     <div>
@@ -191,7 +191,7 @@
                 </ul>
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
-            <article class="vehicle-card">
+            <article class="vehicle-card" data-group="sedan">
                 <img class="vehicle-img" src="img/maybach-sedan.jpg" alt="Maybach Sedan">
                 <div class="vehicle-info">
                     <div>
@@ -211,6 +211,8 @@
                 <a href="Details.html" class="btn-details">View Details</a>
             </article>
         </section>
+
+        <p class="no-vehicles" id="no-vehicles" hidden>No vehicles available in this category yet.</p>
 
         <section class="brands">
             <span>Toyota</span>
@@ -273,5 +275,29 @@
         </div>
         <p class="copy">© Copyright Car Rental 2024. Design by Figma.guru</p>
     </footer>
+
+    <script>
+        const groupButtons = document.querySelectorAll('.group-btn');
+        const vehicleCards = document.querySelectorAll('.vehicle-card');
+        const emptyMessage = document.getElementById('no-vehicles');
+
+        groupButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                document.querySelector('.group-btn.active')?.classList.remove('active');
+                btn.classList.add('active');
+
+                const selectedGroup = btn.dataset.group;
+                let visibleCount = 0;
+
+                vehicleCards.forEach((card) => {
+                    const match = selectedGroup === 'all' || card.dataset.group === selectedGroup;
+                    card.style.display = match ? '' : 'none';
+                    if (match) visibleCount++;
+                });
+
+                emptyMessage.hidden = visibleCount > 0;
+            });
+        });
+    </script>
 </body>
 </html>
