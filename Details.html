@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent Car - Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Vehicles.css">
+    <link rel="stylesheet" href="Details.css">
+</head>
+<body class="details-page">
+    <header>
+        <a class="brand" href="index.html"><img src="img/logo.jpg" alt="">Car Rental</a>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="burger">☰</label>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Vehicles.html">Vehicles</a></li>
+                <li><a href="Details.html" class="current">Details</a></li>
+                <li><a href="About%20Us.html">About Us</a></li>
+                <li><a href="Contact%20Us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="details-hero">
+            <div class="details-gallery">
+                <div class="details-title-row">
+                    <div>
+                        <h1 id="car-name">Mercedes</h1>
+                        <p class="car-type" id="car-type">Sedan</p>
+                    </div>
+                    <div class="details-price">
+                        <strong id="car-price">$25</strong>
+                        <span>/ day</span>
+                    </div>
+                </div>
+
+                <div class="main-photo-box">
+                    <img id="car-main-img" src="img/mercedes-sedan.jpg" alt="Mercedes Sedan">
+                </div>
+
+                <div class="thumb-row" id="thumb-row">
+                    <button type="button" class="thumb-btn active" data-src="img/mercedes-sedan.jpg"><img src="img/mercedes-sedan.jpg" alt="View 1"></button>
+                    <button type="button" class="thumb-btn" data-src="img/mercedes-sedan-2.jpg"><img src="img/mercedes-sedan-2.jpg" alt="View 2"></button>
+                    <button type="button" class="thumb-btn" data-src="img/maybach-sedan.jpg"><img src="img/maybach-sedan.jpg" alt="View 3"></button>
+                </div>
+            </div>
+
+            <div class="details-specs-col">
+                <h2>Technical Specification</h2>
+
+                <div class="specs-grid">
+                    <div class="spec-box">
+                        <img src="img/icons/gear.svg" alt="">
+                        <strong>Gear Box</strong>
+                        <span id="spec-gear">Automat</span>
+                    </div>
+                    <div class="spec-box">
+                        <img src="img/icons/fuel.svg" alt="">
+                        <strong>Fuel</strong>
+                        <span id="spec-fuel">PB 95</span>
+                    </div>
+                    <div class="spec-box">
+                        <img src="img/icons/snow.svg" alt="">
+                        <strong>Doors</strong>
+                        <span id="spec-doors">4</span>
+                    </div>
+                    <div class="spec-box">
+                        <img src="img/icons/snow.svg" alt="">
+                        <strong>Air Conditioner</strong>
+                        <span id="spec-ac">Yes</span>
+                    </div>
+                    <div class="spec-box">
+                        <img src="img/icons/gear.svg" alt="">
+                        <strong>Seats</strong>
+                        <span id="spec-seats">5</span>
+                    </div>
+                    <div class="spec-box">
+                        <img src="img/icons/fuel.svg" alt="">
+                        <strong>Distance</strong>
+                        <span id="spec-distance">500 km</span>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-rent" id="btn-rent">Rent a car</button>
+                <p class="rent-notice" id="rent-notice" hidden>Reservation request sent! Our team will contact you shortly.</p>
+
+                <div class="equipment-block">
+                    <h3>Car Equipment</h3>
+                    <ul class="equipment-list">
+                        <li><span>✓</span> ABS</li>
+                        <li><span>✓</span> Air Bags</li>
+                        <li><span>✓</span> Cruise Control</li>
+                        <li><span>✓</span> Air Conditioner</li>
+                        <li><span>✓</span> Bluetooth</li>
+                        <li><span>✓</span> GPS Navigation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="top">
+            <a class="brand" href="index.html"><img src="img/logo.jpg" alt="">Car Rental</a>
+            <div class="info">
+                <div><p>📍Address</p><b>Oxford Ave. Cary, NC 27511</b></div>
+            </div>
+            <div class="info">
+                <div><p>📧Email</p><b>nwiger@yahoo.com</b></div>
+            </div>
+            <div class="info">
+                <div><p>📞Phone</p><b>+537 547-6401</b></div>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <div class="col">
+                <h4 class="slogan">Faucibus faucibus pellentesque dictum turpis. Id pellentesque turpis massa a id iaculis lorem t...</h4>
+                <div class="social">
+                    <a href="#"><img src="img/face.jpg" alt="facebook"></a>
+                    <a href="#"><img src="img/inst.jpg" alt="instagram"></a>
+                    <a href="#"><img src="img/x.jpg" alt="x"></a>
+                </div>
+            </div>
+            <div class="col">
+                <h4>Useful links</h4>
+                <ul>
+                    <li><a href="About%20Us.html">About us</a></li>
+                    <li><a href="Contact%20Us.html">Contact us</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>Vehicles</h4>
+                <ul>
+                    <li><a href="Vehicles.html">Sedan</a></li>
+                    <li><a href="Vehicles.html">Cabriolet</a></li>
+                    <li><a href="Vehicles.html">Pickup</a></li>
+                    <li><a href="Vehicles.html">Minivan</a></li>
+                    <li><a href="Vehicles.html">SUV</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h4>Download App</h4>
+                <a href="#"><img class="store" src="img/App%20Store.jpg" alt="App Store"></a>
+                <a href="#"><img class="store" src="img/play%20market.jpg" alt="Google Play"></a>
+            </div>
+        </div>
+        <p class="copy">© Copyright Car Rental 2024. Design by Figma.guru</p>
+    </footer>
+</body>
+</html>
